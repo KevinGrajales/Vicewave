@@ -27,8 +27,452 @@
 
    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
 
-<body>
 
+    <body>
+
+   <header class="sticky top-0 z-50 border-b border-[var(--line)] bg-[var(--surface)]">
+
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
+
+        <!-- LOGOTIPO -->
+        <a href="index.html" class="flex items-center gap-2.5" aria-label="ViceWave Studio - Inicio">
+
+            <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-[var(--text)] text-lg font-bold text-[var(--surface)]">
+                W
+            </div>
+
+            <div class="flex flex-col leading-none">
+                <span class="text-base font-bold">ViceWave</span>
+                <span class="mt-1 text-[9px] font-semibold tracking-[0.25em]">
+                    STUDIO
+                </span>
+            </div>
+
+        </a>
+
+        <!-- NAVEGACIÓN ESCRITORIO -->
+        <nav class="hidden items-center gap-8 text-sm font-semibold md:flex"
+             aria-label="Navegación principal">
+
+            <a href="index.html" class="text-[var(--accent)]">
+                Inicio
+            </a>
+
+            <a href="servicios.html" class="transition hover:text-[var(--accent)]">
+                Servicios
+            </a>
+
+            <a href="contacto.html" class="transition hover:text-[var(--accent)]">
+                Contacto
+            </a>
+
+        </nav>
+
+        <!-- MENÚ MÓVIL -->
+        <details class="relative md:hidden">
+
+            <summary class="cursor-pointer list-none rounded-lg border border-[var(--line)] px-4 py-2 text-sm font-semibold">
+                Menú
+            </summary>
+
+            <nav class="absolute right-0 top-12 flex w-44 flex-col gap-4 rounded-xl border border-[var(--line)] bg-[var(--surface)] p-5 text-sm font-semibold shadow-lg"
+                 aria-label="Navegación móvil">
+
+                <a href="index.html" class="hover:text-[var(--accent)]">
+                    Inicio
+                </a>
+
+                <a href="servicios.html" class="hover:text-[var(--accent)]">
+                    Servicios
+                </a>
+
+                <a href="contacto.html" class="hover:text-[var(--accent)]">
+                    Contacto
+                </a>
+
+            </nav>
+
+        </details>
+
+    </div>
+
+</header>
+
+
+    <main>
+
+        <!-- HERO SERVICIOS -->
+        <section class="bg-[var(--tint)] px-6 py-24">
+            <div class="mx-auto max-w-6xl">
+
+                <span class="mb-4 block text-xs font-bold uppercase tracking-[0.2em] text-[var(--mint)]">
+                    Servicios
+                </span>
+
+                <h1 class="max-w-3xl text-5xl font-bold sm:text-6xl">
+                    De la identidad
+                    <span class="text-decorative text-[var(--accent)]">a la reserva.</span>
+                </h1>
+
+                <p class="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--muted)]">
+                    Cuatro formas de mejorar cómo la gente encuentra tu negocio,
+                    entiende qué ofreces y decide visitarte.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="px-6 py-24">
+            <div class="mx-auto max-w-6xl">
+
+                <div class="mb-12">
+                    <span class="mb-3 block text-xs font-bold uppercase tracking-[0.2em] text-[var(--mint)]">
+                        Servicios para negocios costeros
+                    </span>
+
+                    <h2 class="text-4xl font-bold sm:text-5xl">
+                        Cuatro formas de crecer
+                    </h2>
+
+                    <p class="mt-4 max-w-2xl leading-relaxed text-[var(--muted)]">
+                        Soluciones diseñadas para conectar la identidad de tu negocio
+                        con experiencias digitales claras y fáciles de utilizar.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+
+                    <!-- SERVICIO 1 -->
+                    <article class="card rounded-2xl p-8 transition hover:-translate-y-1 hover:shadow-lg">
+
+                        <span class="mb-6 block text-sm font-bold text-[var(--mint)]">
+                            01 / IDENTIDAD
+                        </span>
+
+                        <h3 class="mb-4 text-2xl font-bold">
+                            Branding e identidad
+                        </h3>
+
+                        <p class="mb-6 leading-relaxed text-[var(--muted)]">
+                            Definimos los colores, la tipografía y la voz de tu marca
+                            para construir una identidad visual reconocible y coherente.
+                        </p>
+
+                        <h4 class="mb-2 font-bold">Beneficios</h4>
+
+                        <ul class="mb-6 list-inside list-disc space-y-2 text-sm text-[var(--muted)]">
+                            <li>Identidad consistente en todos tus canales.</li>
+                            <li>Piezas visuales fáciles de reutilizar.</li>
+                        </ul>
+
+                        <p class="border-t border-[var(--line)] pt-4 text-sm leading-relaxed">
+                            <strong>Caso de uso:</strong> un restaurante aplica el mismo
+                            sistema visual en su carta, señalización y plantillas.
+                        </p>
+
+                    </article>
+
+                    <!-- SERVICIO 2 -->
+                    <article class="card rounded-2xl p-8 transition hover:-translate-y-1 hover:shadow-lg">
+
+                        <span class="mb-6 block text-sm font-bold text-[var(--mint)]">
+                            02 / DIGITAL
+                        </span>
+
+                        <h3 class="mb-4 text-2xl font-bold">
+                            Experiencias web
+                        </h3>
+
+                        <p class="mb-6 leading-relaxed text-[var(--muted)]">
+                            Organizamos el contenido de tu negocio en sitios web
+                            atractivos, intuitivos y adaptados a dispositivos móviles.
+                        </p>
+
+                        <h4 class="mb-2 font-bold">Beneficios</h4>
+
+                        <ul class="mb-6 list-inside list-disc space-y-2 text-sm text-[var(--muted)]">
+                            <li>Lectura cómoda desde cualquier dispositivo.</li>
+                            <li>Acceso claro a la información del negocio.</li>
+                        </ul>
+
+                        <p class="border-t border-[var(--line)] pt-4 text-sm leading-relaxed">
+                            <strong>Caso de uso:</strong> un hotel boutique presenta
+                            habitaciones, tarifas de referencia y cómo llegar.
+                        </p>
+
+                    </article>
+
+                    <!-- SERVICIO 3 -->
+                    <article class="card rounded-2xl p-8 transition hover:-translate-y-1 hover:shadow-lg">
+
+                        <span class="mb-6 block text-sm font-bold text-[var(--mint)]">
+                            03 / RESERVAS
+                        </span>
+
+                        <h3 class="mb-4 text-2xl font-bold">
+                            Sistemas de reservas
+                        </h3>
+
+                        <p class="mb-6 leading-relaxed text-[var(--muted)]">
+                            Presentamos fechas, horarios y cupos para facilitar
+                            la consulta de disponibilidad y la toma de decisiones.
+                        </p>
+
+                        <h4 class="mb-2 font-bold">Beneficios</h4>
+
+                        <ul class="mb-6 list-inside list-disc space-y-2 text-sm text-[var(--muted)]">
+                            <li>Menos pasos para consultar y reservar.</li>
+                            <li>Disponibilidad presentada de forma clara.</li>
+                        </ul>
+
+                        <p class="border-t border-[var(--line)] pt-4 text-sm leading-relaxed">
+                            <strong>Caso de uso:</strong> un club de playa muestra
+                            su capacidad antes de solicitar los datos del visitante.
+                        </p>
+
+                    </article>
+
+                    <!-- SERVICIO 4 -->
+                    <article class="card rounded-2xl p-8 transition hover:-translate-y-1 hover:shadow-lg">
+
+                        <span class="mb-6 block text-sm font-bold text-[var(--mint)]">
+                            04 / MARKETING
+                        </span>
+
+                        <h3 class="mb-4 text-2xl font-bold">
+                            Campañas y crecimiento
+                        </h3>
+
+                        <p class="mb-6 leading-relaxed text-[var(--muted)]">
+                            Conectamos las publicaciones de tu negocio con páginas
+                            digitales para promocionar eventos y temporadas.
+                        </p>
+
+                        <h4 class="mb-2 font-bold">Beneficios</h4>
+
+                        <ul class="mb-6 list-inside list-disc space-y-2 text-sm text-[var(--muted)]">
+                            <li>Información actualizada para tus visitantes.</li>
+                            <li>Piezas adaptadas a diferentes canales.</li>
+                        </ul>
+
+                        <p class="border-t border-[var(--line)] pt-4 text-sm leading-relaxed">
+                            <strong>Caso de uso:</strong> un festival reúne su cartelera,
+                            horarios y entradas en una misma página.
+                        </p>
+
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        
+<!-- CÓMO TRABAJAMOS -->
+<section class="bg-[var(--tint)] px-6 py-24">
+    <div class="mx-auto max-w-6xl">
+
+        <div class="mb-12">
+            <span class="mb-3 block text-xs font-bold uppercase tracking-[0.2em] text-[var(--mint)]">
+                Nuestro proceso
+            </span>
+
+            <h2 class="text-4xl font-bold sm:text-5xl">
+                Cómo trabajamos
+            </h2>
+
+            <p class="mt-4 max-w-2xl leading-relaxed text-[var(--muted)]">
+                Cada proyecto sigue un proceso organizado para transformar
+                una idea en una experiencia digital funcional.
+            </p>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-4">
+
+            <!-- ETAPA 1 -->
+            <article class="border-t-2 border-[var(--accent)] pt-5">
+                <span class="mb-4 block text-3xl font-bold text-[var(--accent)]">
+                    01
+                </span>
+
+                <h3 class="mb-3 text-xl font-bold">
+                    Descubrimiento
+                </h3>
+
+                <p class="text-sm leading-relaxed text-[var(--muted)]">
+                    Revisamos qué busca tu público y dónde se le dificulta
+                    encontrar tu negocio o realizar una reserva.
+                </p>
+            </article>
+
+            <!-- ETAPA 2 -->
+            <article class="border-t-2 border-[var(--accent)] pt-5">
+                <span class="mb-4 block text-3xl font-bold text-[var(--accent)]">
+                    02
+                </span>
+
+                <h3 class="mb-3 text-xl font-bold">
+                    Dirección creativa
+                </h3>
+
+                <p class="text-sm leading-relaxed text-[var(--muted)]">
+                    Proponemos una identidad visual y definimos las piezas
+                    que necesita tu proyecto.
+                </p>
+            </article>
+
+            <!-- ETAPA 3 -->
+            <article class="border-t-2 border-[var(--accent)] pt-5">
+                <span class="mb-4 block text-3xl font-bold text-[var(--accent)]">
+                    03
+                </span>
+
+                <h3 class="mb-3 text-xl font-bold">
+                    Desarrollo
+                </h3>
+
+                <p class="text-sm leading-relaxed text-[var(--muted)]">
+                    Construimos las piezas digitales y probamos los recorridos
+                    en dispositivos móviles y de escritorio.
+                </p>
+            </article>
+
+            <!-- ETAPA 4 -->
+            <article class="border-t-2 border-[var(--accent)] pt-5">
+                <span class="mb-4 block text-3xl font-bold text-[var(--accent)]">
+                    04
+                </span>
+
+                <h3 class="mb-3 text-xl font-bold">
+                    Lanzamiento
+                </h3>
+
+                <p class="text-sm leading-relaxed text-[var(--muted)]">
+                    Publicamos, verificamos los enlaces y entregamos
+                    los archivos acordados.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- LLAMADO A LA ACCIÓN -->
+<section class="px-6 py-24">
+    <div class="mx-auto max-w-6xl">
+
+        <div class="rounded-3xl bg-[var(--surface)] px-8 py-16 text-center sm:px-16">
+
+            <span class="mb-4 block text-xs font-bold uppercase tracking-[0.2em] text-[var(--mint)]">
+                Hagamos algo increíble
+            </span>
+
+            <h2 class="mx-auto max-w-3xl text-4xl font-bold sm:text-5xl">
+                De la idea a una experiencia
+                <span class="text-decorative text-[var(--accent)]">que conecta.</span>
+            </h2>
+
+            <p class="mx-auto mt-6 max-w-2xl leading-relaxed text-[var(--muted)]">
+                Cuéntanos qué necesitas construir y encontremos juntos
+                la mejor manera de llevar tu negocio al siguiente nivel.
+            </p>
+
+            <a href="contacto.html#formulario"
+               class="btn-primary mt-8">
+                Cuéntanos qué necesitas construir →
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+</main>
+
+<footer class="border-t border-[var(--line)] bg-[var(--surface)] px-6 py-12">
+
+    <div class="mx-auto grid max-w-6xl gap-10 md:grid-cols-3">
+
+        <!-- IDENTIDAD -->
+        <div>
+            <a href="index.html" class="mb-4 inline-flex items-center gap-3">
+                <span class="grid h-11 w-11 place-items-center rounded-xl bg-[var(--text)] text-xl font-bold text-[var(--surface)]">
+                    W
+                </span>
+
+                <span class="flex flex-col leading-tight">
+                    <span class="text-lg font-bold">ViceWave</span>
+                    <span class="text-[9px] tracking-[0.3em]">STUDIO</span>
+                </span>
+            </a>
+
+            <p class="max-w-xs text-sm leading-relaxed text-[var(--muted)]">
+                Diseño y tecnología para negocios costeros.
+                Creamos experiencias digitales que conectan marcas con personas.
+            </p>
+        </div>
+
+        <!-- NAVEGACIÓN -->
+        <div>
+            <h3 class="mb-4 text-lg font-bold">Explora</h3>
+
+            <ul class="space-y-3 text-sm text-[var(--muted)]">
+                <li>
+                    <a href="index.html" class="transition hover:text-[var(--accent)]">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="servicios.html" class="transition hover:text-[var(--accent)]">
+                        Servicios
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html" class="transition hover:text-[var(--accent)]">
+                        Contacto
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- CONTACTO -->
+        <div>
+            <h3 class="mb-4 text-lg font-bold">Hablemos</h3>
+
+            <ul class="space-y-3 text-sm text-[var(--muted)]">
+                <li>
+                    hola@vicewavestudio.example
+                </li>
+
+                <li>
+                    +1 (305) 555-0188
+                </li>
+
+                <li>
+                    Ocean Drive, Miami
+                </li>
+            </ul>
+
+            <a href="contacto.html#formulario"
+               class="mt-5 inline-flex text-sm font-bold text-[var(--accent)] transition hover:underline">
+                Cuéntanos tu proyecto →
+            </a>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="mx-auto mt-10 max-w-6xl border-t border-[var(--line)] pt-6 text-center text-xs text-[var(--muted)]">
+        © 2026 ViceWave Studio. Todos los derechos reservados.
+    </div>
+
+</footer>
  
 
 </body>
