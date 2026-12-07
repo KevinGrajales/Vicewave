@@ -1,0 +1,109 @@
+:root {
+     color-scheme: light;
+
+    --bg: #FBF3EC;
+    --surface: #FFFAF6;
+    --tint: #F2E6E9;
+    --text: #27192C;
+    --muted: #604D61;
+    --line: #DECBD4;
+    --control: #9B7C94;
+    --accent: #922055;
+    --mint: #165E59;
+    --action-bg: #922055;
+    --action-text: #FFF9F5;
+    --focus: #6D1769;
+    --invalid: #A32044;
+
+    color-scheme: dark;
+
+        --bg: #150F20;
+        --surface: #21172C;
+        --tint: #1C1427;
+        --text: #FFF2EA;
+        --muted: #D5C4D5;
+        --line: #45334D;
+        --control: #917C97;
+        --accent: #FFABD0;
+        --mint: #8AECE3;
+        --action-bg: #FFABD0;
+        --action-text: #311629;
+        --focus: #8AECE3;
+        --invalid: #FF9BA7;
+    
+
+    /* tipografias */
+    --font-heading: 'Barlow Condensed', sans-serif;
+    --font-body: system-ui, sans-serif;
+    --font-decorative: Georgia, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+}
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos generales */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 16px;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 800;
+}
+
+.text-decorative {
+    font-family: var(--font-decorative);
+    font-style: italic;
+}
+
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    color: var(--text);
+}
+
+.btn-primary {
+    background-color: var(--action-bg);
+    color: var(--action-text);
+    border-radius: 999px;
+    padding: 12px 22px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+
+.btn-primary:hover {
+    opacity: 0.85;
+}
+
+.text-accent {
+    color: var(--accent);
+}
+
+/* Indicador de foco para navegación con teclado */
+:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+}
+
+/* Ocultar marcador predeterminado del summary */
+summary::-webkit-details-marker {
+    display: none;
+}
