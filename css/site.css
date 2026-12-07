@@ -1,6 +1,7 @@
 :root {
-     color-scheme: light;
+    color-scheme: light;
 
+    /* Tema claro */
     --bg: #FBF3EC;
     --surface: #FFFAF6;
     --tint: #F2E6E9;
@@ -15,36 +16,35 @@
     --focus: #6D1769;
     --invalid: #A32044;
 
-    color-scheme: dark;
-
-        --bg: #150F20;
-        --surface: #21172C;
-        --tint: #1C1427;
-        --text: #FFF2EA;
-        --muted: #D5C4D5;
-        --line: #45334D;
-        --control: #917C97;
-        --accent: #FFABD0;
-        --mint: #8AECE3;
-        --action-bg: #FFABD0;
-        --action-text: #311629;
-        --focus: #8AECE3;
-        --invalid: #FF9BA7;
-    
-
-    /* tipografias */
+    /* Tipografías */
     --font-heading: 'Barlow Condensed', sans-serif;
     --font-body: system-ui, sans-serif;
     --font-decorative: Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --bg: #150F20;
+    --surface: #21172C;
+    --tint: #1C1427;
+    --text: #FFF2EA;
+    --muted: #D5C4D5;
+    --line: #45334D;
+    --control: #917C97;
+    --accent: #FFABD0;
+    --mint: #8AECE3;
+    --action-bg: #FFABD0;
+    --action-text: #311629;
+    --focus: #8AECE3;
+    --invalid: #FF9BA7;
 }
+
+
 
 /* Configuración general */
 * {
-    margin: 0;
-    padding: 0;
+   
     box-sizing: border-box;
 }
 
@@ -106,4 +106,45 @@ h1, h2, h3 {
 /* Ocultar marcador predeterminado del summary */
 summary::-webkit-details-marker {
     display: none;
+}
+
+main {
+    width: 100%;
+}
+
+main > section {
+    width: 100%;
+}
+
+main > section > div {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 32px;
+}
+
+/* Separación entre secciones */
+main > section {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+/* Separación entre títulos y contenido */
+main h2 {
+    margin-bottom: 24px;
+}
+
+/* Separación entre tarjetas */
+main .grid {
+    gap: 24px;
+}
+
+/* Espaciado de las tarjetas */
+main article {
+    padding: 24px;
+}
+
+/* Separación entre títulos y párrafos */
+main article h3 {
+    margin-bottom: 12px;
 }

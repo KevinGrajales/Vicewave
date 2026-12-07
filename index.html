@@ -93,12 +93,12 @@
 
 </header>
 
-<!-- HERO / PORTADA -->
+<!-- PORTADA -->
 <main>
 
     <section class="bg-gradient-to-br from-[var(--tint)] via-[var(--bg)] to-[#F5D8D0] px-6 py-16 md:py-24">
 
-        <div class="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
+        <div class="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-12 md:grid-cols-2">
 
             <!-- CONTENIDO -->
             <div>
@@ -187,7 +187,8 @@
         <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
 
             <!-- SERVICIO 1 -->
-            <article class="rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6 transition hover:-translate-y-1 hover:shadow-lg">
+            <article class="min-h-full rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6">
+        
 
                 <span class="mb-6 block text-sm font-bold text-[var(--mint)]">
                     01 / IDENTIDAD
@@ -204,7 +205,7 @@
             </article>
 
             <!-- SERVICIO 2 -->
-            <article class="rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6 transition hover:-translate-y-1 hover:shadow-lg">
+           <article class="min-h-full rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6">
 
                 <span class="mb-6 block text-sm font-bold text-[var(--mint)]">
                     02 / DIGITAL
@@ -221,9 +222,8 @@
             </article>
 
             <!-- SERVICIO 3 -->
-            <article class="rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6 transition hover:-translate-y-1 hover:shadow-lg">
-
-                <span class="mb-6 block text-sm font-bold text-[var(--mint)]">
+          <article class="min-h-full rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6">
+                <span class="mb-6 block text-sm font-bold text-[var(--mint)]"></span>
                     03 / RESERVAS
                 </span>
 
@@ -238,7 +238,7 @@
             </article>
 
             <!-- SERVICIO 4 -->
-            <article class="rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6 transition hover:-translate-y-1 hover:shadow-lg">
+           <article class="min-h-full rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6">
 
                 <span class="mb-6 block text-sm font-bold text-[var(--mint)]">
                     04 / MARKETING
@@ -356,7 +356,246 @@
 
 </section>
 
+<!-- PROYECTOS -->
+<section id="proyectos" class="bg-[var(--bg)] px-6 py-20">
+
+    <div class="mx-auto max-w-6xl">
+
+        <!-- ENCABEZADO -->
+        <div class="mb-12">
+            <span class="mb-3 block text-xs font-bold uppercase tracking-[0.2em] text-[var(--mint)]">
+                Portafolio ficticio
+            </span>
+
+            <h2 class="text-4xl font-bold sm:text-5xl">
+                Tres proyectos de costa
+            </h2>
+        </div>
+
+        <!-- TARJETAS -->
+        <div class="grid gap-6 md:grid-cols-3">
+
+            <!-- OCEAN CLUB -->
+            <article class="overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--surface)]">
+
+                <img
+                    src="assets/proyectos/ocean-club.png"
+                    alt="Portada gráfica de Ocean Club"
+                    class="h-48 w-full object-cover"
+                    width="600"
+                    height="350"
+                >
+
+                <div class="p-5">
+                    <h3 class="mb-2 text-2xl font-bold">
+                        Ocean Club
+                    </h3>
+
+                    <p class="text-sm leading-relaxed text-[var(--muted)]">
+                        Identidad, web y reservas para un club de playa.
+                    </p>
+                </div>
+
+            </article>
+
+            <!-- BAHÍA BISTRO -->
+            <article class="overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--surface)]">
+
+                <img
+                    src="assets/proyectos/bahia-bistro.png"
+                    alt="Portada gráfica de Bahía Bistro"
+                    class="h-48 w-full object-cover"
+                    width="600"
+                    height="350"
+                >
+
+                <div class="p-5">
+                    <h3 class="mb-2 text-2xl font-bold">
+                        Bahía Bistro
+                    </h3>
+
+                    <p class="text-sm leading-relaxed text-[var(--muted)]">
+                        Identidad y carta digital para un restaurante frente al mar.
+                    </p>
+                </div>
+
+            </article>
+
+            <!-- COAST FEST -->
+            <article class="overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--surface)]">
+
+                <img
+                    src="assets/proyectos/coast-fest.png"
+                    alt="Portada gráfica de Coast Fest"
+                    class="h-48 w-full object-cover"
+                    width="600"
+                    height="350"
+                >
+
+                <div class="p-5">
+                    <h3 class="mb-2 text-2xl font-bold">
+                        Coast Fest
+                    </h3>
+
+                    <p class="text-sm leading-relaxed text-[var(--muted)]">
+                        Campaña, cartelera y entradas para un festival.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios" class="bg-[var(--tint)] px-6 py-20">
+
+    <div class="mx-auto max-w-6xl">
+
+        <div class="mb-12">
+            <span class="mb-3 block text-xs font-bold uppercase tracking-[0.2em] text-[var(--mint)]">
+                Opiniones
+            </span>
+
+            <h2 class="text-4xl font-bold sm:text-5xl">
+                Testimonios de ejemplo
+            </h2>
+
+            <p class="mt-3 text-sm text-[var(--muted)]">
+                Las personas y citas presentadas son ficticias.
+            </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+
+            <!-- TESTIMONIO 1 -->
+            <article class="rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-7">
+
+                <span class="mb-5 block text-4xl text-[var(--accent)]">
+                    “
+                </span>
+
+                <blockquote class="mb-6 text-lg leading-relaxed">
+                    Ahora el equipo comparte el enlace de la carta y deja de mandar un PDF cada vez que cambia un plato.
+                </blockquote>
+
+                <div>
+                    <p class="font-bold">Julián</p>
+                    <p class="text-sm text-[var(--muted)]">Bahía Bistro</p>
+                </div>
+
+            </article>
+
+            <!-- TESTIMONIO 2 -->
+            <article class="rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-7">
+
+                <span class="mb-5 block text-4xl text-[var(--accent)]">
+                    “
+                </span>
+
+                <blockquote class="mb-6 text-lg leading-relaxed">
+                    Quien llega desde el celular puede ver el horario y pedir una mesa en la misma pantalla.
+                </blockquote>
+
+                <div>
+                    <p class="font-bold">Marina</p>
+                    <p class="text-sm text-[var(--muted)]">Ocean Club</p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
 </main>
+
+<!-- FOOTER -->
+<footer class="border-t border-[var(--line)] bg-[var(--surface)] px-6 py-12">
+
+    <div class="mx-auto grid max-w-6xl gap-10 md:grid-cols-3">
+
+        <!-- IDENTIDAD -->
+        <div>
+            <a href="index.html" class="mb-4 inline-flex items-center gap-3">
+                <span class="grid h-11 w-11 place-items-center rounded-xl bg-[var(--text)] text-xl font-bold text-[var(--surface)]">
+                    W
+                </span>
+
+                <span class="flex flex-col leading-tight">
+                    <span class="text-lg font-bold">ViceWave</span>
+                    <span class="text-[9px] tracking-[0.3em]">STUDIO</span>
+                </span>
+            </a>
+
+            <p class="max-w-xs text-sm leading-relaxed text-[var(--muted)]">
+                Diseño y tecnología para negocios costeros.
+                Creamos experiencias digitales que conectan marcas con personas.
+            </p>
+        </div>
+
+        <!-- NAVEGACIÓN -->
+        <div>
+            <h3 class="mb-4 text-lg font-bold">Explora</h3>
+
+            <ul class="space-y-3 text-sm text-[var(--muted)]">
+                <li>
+                    <a href="index.html" class="transition hover:text-[var(--accent)]">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="servicios.html" class="transition hover:text-[var(--accent)]">
+                        Servicios
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html" class="transition hover:text-[var(--accent)]">
+                        Contacto
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- CONTACTO -->
+        <div>
+            <h3 class="mb-4 text-lg font-bold">Hablemos</h3>
+
+            <ul class="space-y-3 text-sm text-[var(--muted)]">
+                <li>
+                    hola@vicewavestudio.example
+                </li>
+
+                <li>
+                    +1 (305) 555-0188
+                </li>
+
+                <li>
+                    Ocean Drive, Miami
+                </li>
+            </ul>
+
+            <a href="contacto.html#formulario"
+               class="mt-5 inline-flex text-sm font-bold text-[var(--accent)] transition hover:underline">
+                Cuéntanos tu proyecto →
+            </a>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="mx-auto mt-10 max-w-6xl border-t border-[var(--line)] pt-6 text-center text-xs text-[var(--muted)]">
+        © 2026 ViceWave Studio. Todos los derechos reservados.
+    </div>
+
+</footer>
 
 </body>
 
